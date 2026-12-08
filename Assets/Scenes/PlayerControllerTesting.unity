@@ -1350,6 +1350,7 @@ MonoBehaviour:
   Gravity: -9.8
   cameraTransform: {fileID: 778987123}
   shouldFaceMoveDirection: 0
+  CatAnimationController: {fileID: 1777972809}
 --- !u!114 &1606742400
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1377,7 +1378,7 @@ GameObject:
   - component: {fileID: 1777972808}
   - component: {fileID: 1777972809}
   m_Layer: 0
-  m_Name: Sprite
+  m_Name: CatSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1393,7 +1394,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.000000037253, y: 0, z: 0}
-  m_LocalScale: {x: 0.032599, y: 0.021174362, z: 0.1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1585329639}
@@ -1447,7 +1448,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 2410fb12b457197439008ce13d210e88, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 0deeefefed1479548b5333a747fc0560, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

@@ -16,7 +16,12 @@ public class PlayerControler : MonoBehaviour
     private Vector3 moveinput;
     private Vector3 velocity;
 
+    //animation controller refrence
+    public Animator CatAnimationController;
+    //This is for checking if charachter is moving (for animations transistion)
+    public float HorizontalMovement = 0.0f;
 
+    
 
     void Start()
     {
@@ -72,7 +77,9 @@ public class PlayerControler : MonoBehaviour
         velocity.y += Gravity * Time.deltaTime;
         CatControler.Move(velocity * Time.deltaTime);
 
-       
+
+        //horizontal movement + animator speed paramater
+
     }
 }
 
